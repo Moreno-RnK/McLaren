@@ -1,0 +1,185 @@
+/* JetBrains, Roboto, Share Tech, Unna */
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@100..800&family=Roboto:wght@100..900&family=Share+Tech+Mono&family=Unna:wght@400;700&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: "Share Tech Mono", monospace;
+    font-weight: 100;
+    color: rgb(32, 32, 32);
+    line-height: 1.5;
+}
+
+.wrapper {
+    max-width: 90%;
+    margin: 0 auto;
+    padding: 15px 0;
+}
+
+.header {
+    color: white;
+    background-color: black;
+    backdrop-filter: blur(150px);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.header .wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header .logo {
+    height: 1.8vw;
+}
+
+.header .menu {
+    display: flex;
+    justify-content: flex-end;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.header a {
+    text-decoration: none;
+    color: white;
+    font-size: 1rem;
+    transition: color 0.3s ease;
+}
+
+.header a:hover {
+    color: orangered;
+}
+
+.main {
+    height: 140vh;
+    background-color: black;
+    background-repeat: no-repeat;
+    background-image: url('imgs/Mclaren2E.jpg');
+    background-position: center;
+    background-size: cover;
+}
+
+.main .wrapper {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    color: white;
+    width: 100%;
+    height: 95%;
+}
+
+.main .top-area {
+    display: flex;
+    flex: 1;
+    justify-content: space-between;
+    margin-top: 30px;
+}
+
+.main .name {
+    font-size: 2vw;
+    color: white;
+}
+
+.main .specs {
+    display: flex;
+    flex-direction: column;
+}
+
+.main .number {
+    font-family: "JetBrains Mono";
+    font-weight: 300;
+    font-size: 3vw;
+}
+
+.main .unit {
+    display: flex;
+    font-family: "JetBrains Mono";
+    justify-content: end;
+
+}
+
+.main .text-area {
+    font-family: "JetBrains Mono";
+    font-weight: bolder;
+    text-transform: uppercase;
+    color: white;
+    font-size: 3vw;
+    text-align: center;
+    margin-bottom: 10px;
+
+}
+
+.main .text-area a {
+    text-decoration: none;
+    color: white;
+    transition: color 0.3s ease;
+}
+
+.main .text-area a:hover {
+    color: orangered;
+}
+
+.featured .wrapper {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    padding-top: 40px;
+}
+
+.featured .thumb {
+    height: 15vw;
+    width: 25%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.video-container {
+    display: none;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: rgba(5, 10, 15, 0.9);
+    padding: 20px;
+    border-radius: 5px;
+    z-index: 1000;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.8);
+}
+
+.video-container video {
+    width: 100%;
+    height: auto;
+    max-width: 800px;
+}
+
+.close-btn {
+    font-family: "JetBrains Mono";
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background-color: #000000;
+    color:  white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    padding: 5px 10px;
+    font-size: 16px;
+    z-index: 1000;
+    transition: color 0.3s ease;
+}
+
+.close-btn:hover {
+    color: orangered;
+}

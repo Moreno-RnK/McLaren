@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
+    <title>McLaren</title>
+</head>
+
+<body>
+    <div class="header">
+        <div class="wrapper">
+            <img class="logo" src="imgs/logoBranco.svg" alt="McLaren">
+            <div class="menu">
+                <a href="#featured">MODELOS</a>
+                <a href="menu">SOB MEDIDA</a>
+                <a href="menu">SOBRE</a>
+                <div class="op">|</div>
+                <a href="button">LOGIN</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="main">
+        <div class="wrapper">
+            <div class="top-area">
+                <div class="name">McLaren P1™</div>
+                <div class="specs">
+                    <span class="number">350</span>
+                    <span class="unit">KM/H</span>
+                    <span class="number">900</span>
+                    <span class="unit">NM</span>
+                    <span class="number">915</span>
+                    <span class="unit">HP</span>
+                </div>
+            </div>
+            <div class="text-area">
+                <a href="#" id="video">On The Shoulders Of Giants</a>
+            </div>
+            <div id="featured" class="featured">
+                <div class="wrapper">
+                    <img class="thumb" src="imgs/P1-1.jpg" alt="">
+                    <img class="thumb" src="imgs/P1-2.jpg" alt="">
+                    <img class="thumb" src="imgs/P1-3.jpg" alt="">
+                    <img class="thumb" src="imgs/P1-4.jpg" alt="">
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="video-container" id="video-container">
+        <button class="close-btn" id="close-btn">Fechar</button>
+        <video id="local-video" controls>
+            <source src="imgs/P1video.mp4" type="video/mp4">
+        </video>
+    </div>
+    <script src="app.js"></script>
+</body>
+
+</html>
